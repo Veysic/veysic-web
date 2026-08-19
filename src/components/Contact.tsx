@@ -3,6 +3,7 @@
 import { useState, type FormEvent } from "react";
 import { site } from "@/lib/site";
 import ScrollReveal from "./ScrollReveal";
+import SectionHeading from "./SectionHeading";
 
 const serviceOptions = [
   "Fisioterapia Esencial",
@@ -41,25 +42,21 @@ export default function Contact() {
   }
 
   return (
-    <section id="contacto" className="bg-navy-950 py-20 sm:py-28">
+    <section id="contacto" className="bg-white py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
-        <ScrollReveal className="mx-auto max-w-2xl text-center">
-          <p className="text-sm font-semibold uppercase tracking-wider text-mint-400">
-            Contacto
-          </p>
-          <h2 className="mt-3 text-3xl font-bold text-white sm:text-4xl">
-            Hablemos de tu próximo paso
-          </h2>
-          <p className="mt-4 text-navy-200">
-            Escríbenos y te ayudamos a elegir el servicio más adecuado para ti.
-          </p>
+        <ScrollReveal>
+          <SectionHeading
+            eyebrow="Contacto"
+            title="Hablemos de tu próximo paso"
+            description="Escríbenos y te ayudamos a elegir el servicio más adecuado para ti."
+          />
         </ScrollReveal>
 
         <div className="mt-14 grid gap-10 lg:grid-cols-5 lg:gap-12">
           <ScrollReveal className="lg:col-span-3">
             <form
               onSubmit={handleSubmit}
-              className="rounded-3xl bg-white p-7 shadow-xl sm:p-9"
+              className="rounded-2xl border border-cream-300 bg-white p-7 shadow-md sm:p-9"
             >
               <div className="grid gap-5 sm:grid-cols-2">
                 <div>
@@ -71,7 +68,7 @@ export default function Contact() {
                     name="name"
                     type="text"
                     required
-                    className="mt-1.5 w-full rounded-xl border border-navy-200 px-4 py-2.5 text-sm text-navy-900 outline-none focus:border-mint-500 focus:ring-2 focus:ring-mint-100"
+                    className="mt-1.5 w-full rounded-lg border border-cream-400 px-4 py-2.5 text-sm text-navy-900 outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-100"
                   />
                 </div>
                 <div>
@@ -83,7 +80,7 @@ export default function Contact() {
                     name="phone"
                     type="tel"
                     required
-                    className="mt-1.5 w-full rounded-xl border border-navy-200 px-4 py-2.5 text-sm text-navy-900 outline-none focus:border-mint-500 focus:ring-2 focus:ring-mint-100"
+                    className="mt-1.5 w-full rounded-lg border border-cream-400 px-4 py-2.5 text-sm text-navy-900 outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-100"
                   />
                 </div>
                 <div className="sm:col-span-2">
@@ -95,7 +92,7 @@ export default function Contact() {
                     name="email"
                     type="email"
                     required
-                    className="mt-1.5 w-full rounded-xl border border-navy-200 px-4 py-2.5 text-sm text-navy-900 outline-none focus:border-mint-500 focus:ring-2 focus:ring-mint-100"
+                    className="mt-1.5 w-full rounded-lg border border-cream-400 px-4 py-2.5 text-sm text-navy-900 outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-100"
                   />
                 </div>
                 <div className="sm:col-span-2">
@@ -107,7 +104,7 @@ export default function Contact() {
                     name="service"
                     defaultValue=""
                     required
-                    className="mt-1.5 w-full rounded-xl border border-navy-200 bg-white px-4 py-2.5 text-sm text-navy-900 outline-none focus:border-mint-500 focus:ring-2 focus:ring-mint-100"
+                    className="mt-1.5 w-full rounded-lg border border-cream-400 bg-white px-4 py-2.5 text-sm text-navy-900 outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-100"
                   >
                     <option value="" disabled>
                       Selecciona un servicio
@@ -128,7 +125,7 @@ export default function Contact() {
                     name="message"
                     rows={4}
                     required
-                    className="mt-1.5 w-full rounded-xl border border-navy-200 px-4 py-2.5 text-sm text-navy-900 outline-none focus:border-mint-500 focus:ring-2 focus:ring-mint-100"
+                    className="mt-1.5 w-full rounded-lg border border-cream-400 px-4 py-2.5 text-sm text-navy-900 outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-100"
                   />
                 </div>
               </div>
@@ -136,13 +133,13 @@ export default function Contact() {
               <button
                 type="submit"
                 disabled={status === "loading"}
-                className="mt-6 inline-flex w-full items-center justify-center rounded-full bg-mint-500 px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-mint-600 disabled:opacity-60 sm:w-auto"
+                className="mt-6 inline-flex w-full items-center justify-center rounded-lg bg-navy-900 px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-emerald-600 disabled:opacity-60 sm:w-auto"
               >
                 {status === "loading" ? "Enviando..." : "Enviar mensaje"}
               </button>
 
               {status === "success" && (
-                <p className="mt-4 text-sm font-medium text-mint-700">
+                <p className="mt-4 text-sm font-medium text-emerald-700">
                   ¡Gracias! Hemos recibido tu mensaje y te contactaremos pronto.
                 </p>
               )}
@@ -157,26 +154,26 @@ export default function Contact() {
 
           <ScrollReveal delay={120} className="lg:col-span-2">
             <div className="flex h-full flex-col gap-6">
-              <div className="rounded-3xl bg-navy-900/60 p-7 text-navy-100 ring-1 ring-white/10">
+              <div className="rounded-2xl bg-navy-900 p-7 text-white">
                 <h3 className="text-lg font-semibold text-white">Datos de contacto</h3>
-                <ul className="mt-5 space-y-4 text-sm">
+                <ul className="mt-5 space-y-4 text-sm text-white/85">
                   <li className="flex items-start gap-3">
                     <IconPin />
                     <span>{site.address.full}</span>
                   </li>
                   <li className="flex items-start gap-3">
                     <IconPhone />
-                    <a href={site.phoneHref} className="hover:text-mint-300">
+                    <a href={site.phoneHref} className="hover:text-emerald-400">
                       {site.phone}
                     </a>
                   </li>
                   <li className="flex items-start gap-3">
                     <IconMail />
                     <div className="flex flex-col">
-                      <a href={`mailto:${site.emails.luis}`} className="hover:text-mint-300">
+                      <a href={`mailto:${site.emails.luis}`} className="hover:text-emerald-400">
                         {site.emails.luis}
                       </a>
-                      <a href={`mailto:${site.emails.gonzalo}`} className="hover:text-mint-300">
+                      <a href={`mailto:${site.emails.gonzalo}`} className="hover:text-emerald-400">
                         {site.emails.gonzalo}
                       </a>
                     </div>
@@ -187,7 +184,7 @@ export default function Contact() {
                   </li>
                 </ul>
 
-                <div className="mt-6 flex gap-3 border-t border-white/10 pt-6">
+                <div className="mt-6 flex gap-3 border-t border-white/15 pt-6">
                   <SocialIcon href={site.social.instagram} label="Instagram">
                     <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Z" stroke="currentColor" strokeWidth="1.6" />
                     <circle cx="12" cy="12" r="4" stroke="currentColor" strokeWidth="1.6" />
@@ -213,7 +210,7 @@ export default function Contact() {
                 </div>
               </div>
 
-              <div className="min-h-[220px] flex-1 overflow-hidden rounded-3xl ring-1 ring-white/10">
+              <div className="min-h-[220px] flex-1 overflow-hidden rounded-2xl border border-cream-300 shadow-sm">
                 <iframe
                   title="Ubicación de Veysic en Sevilla"
                   src={site.mapsEmbedSrc}
@@ -234,7 +231,7 @@ export default function Contact() {
 
 function IconPin() {
   return (
-    <svg width="18" height="18" viewBox="0 0 20 20" fill="none" className="mt-0.5 flex-none text-mint-400" aria-hidden="true">
+    <svg width="18" height="18" viewBox="0 0 20 20" fill="none" className="mt-0.5 flex-none text-emerald-400" aria-hidden="true">
       <path d="M10 18s6-5.1 6-9.8A6 6 0 0 0 4 8.2C4 12.9 10 18 10 18Z" stroke="currentColor" strokeWidth="1.5" />
       <circle cx="10" cy="8" r="2.2" stroke="currentColor" strokeWidth="1.5" />
     </svg>
@@ -242,14 +239,14 @@ function IconPin() {
 }
 function IconPhone() {
   return (
-    <svg width="18" height="18" viewBox="0 0 20 20" fill="none" className="mt-0.5 flex-none text-mint-400" aria-hidden="true">
+    <svg width="18" height="18" viewBox="0 0 20 20" fill="none" className="mt-0.5 flex-none text-emerald-400" aria-hidden="true">
       <path d="M4 4.5c0-.6.4-1 1-1h2.2c.4 0 .8.3.9.7l.8 2.8c.1.4 0 .8-.3 1.1L7.4 9.3a12 12 0 0 0 5.3 5.3l1.2-1.2c.3-.3.7-.4 1.1-.3l2.8.8c.4.1.7.5.7.9V17c0 .6-.4 1-1 1h-1C9.9 18 4 12.1 4 5.5v-1Z" stroke="currentColor" strokeWidth="1.5" />
     </svg>
   );
 }
 function IconMail() {
   return (
-    <svg width="18" height="18" viewBox="0 0 20 20" fill="none" className="mt-0.5 flex-none text-mint-400" aria-hidden="true">
+    <svg width="18" height="18" viewBox="0 0 20 20" fill="none" className="mt-0.5 flex-none text-emerald-400" aria-hidden="true">
       <rect x="3" y="5" width="14" height="10" rx="2" stroke="currentColor" strokeWidth="1.5" />
       <path d="M4 6.5 10 11l6-4.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
@@ -257,7 +254,7 @@ function IconMail() {
 }
 function IconClock() {
   return (
-    <svg width="18" height="18" viewBox="0 0 20 20" fill="none" className="mt-0.5 flex-none text-mint-400" aria-hidden="true">
+    <svg width="18" height="18" viewBox="0 0 20 20" fill="none" className="mt-0.5 flex-none text-emerald-400" aria-hidden="true">
       <circle cx="10" cy="10" r="7" stroke="currentColor" strokeWidth="1.5" />
       <path d="M10 6v4l2.5 1.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
     </svg>
@@ -279,7 +276,7 @@ function SocialIcon({
       target="_blank"
       rel="noopener noreferrer"
       aria-label={label}
-      className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:bg-mint-500"
+      className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:bg-emerald-500"
     >
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
         {children}

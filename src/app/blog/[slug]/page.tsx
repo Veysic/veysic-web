@@ -46,7 +46,7 @@ export default async function BlogPostPage({ params }: PageProps) {
         <article className="mx-auto max-w-3xl px-5 py-14 lg:px-8">
           <Link
             href="/#blog"
-            className="inline-flex items-center gap-1.5 text-sm font-medium text-mint-600 hover:text-mint-700"
+            className="inline-flex items-center gap-1.5 text-sm font-medium text-emerald-600 hover:text-emerald-700"
           >
             <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
               <path
@@ -60,14 +60,14 @@ export default async function BlogPostPage({ params }: PageProps) {
             Volver al blog
           </Link>
 
-          <p className="mt-6 text-sm font-medium text-navy-500">
+          <p className="mt-6 text-sm font-medium text-charcoal/70">
             {post.dateLabel} · {post.readTime} · Por {post.author}
           </p>
           <h1 className="mt-3 text-3xl font-bold leading-tight text-navy-900 sm:text-4xl">
             {post.title}
           </h1>
 
-          <div className="relative mt-8 aspect-[16/9] w-full overflow-hidden rounded-3xl shadow-md">
+          <div className="relative mt-8 aspect-[16/9] w-full overflow-hidden rounded-3xl shadow-md ring-1 ring-cream-300">
             <Image
               src={post.image}
               alt={post.imageAlt}
@@ -78,17 +78,17 @@ export default async function BlogPostPage({ params }: PageProps) {
             />
           </div>
 
-          <div className="prose-veysic mt-10 space-y-5 text-base leading-relaxed text-navy-700">
+          <div className="prose-veysic mt-10 space-y-5 text-base leading-relaxed text-charcoal">
             {post.content.map((paragraph, i) => (
               <p key={i}>{paragraph}</p>
             ))}
           </div>
 
-          <div className="mt-12 rounded-2xl border border-navy-100 bg-sand-50 p-6 sm:p-8">
+          <div className="mt-12 rounded-2xl border border-cream-300 bg-cream-100 p-6 sm:p-8">
             <h2 className="text-lg font-semibold text-navy-900">
               ¿Quieres que te ayudemos?
             </h2>
-            <p className="mt-2 text-sm text-navy-600">
+            <p className="mt-2 text-sm text-charcoal">
               Reserva una valoración con nuestro equipo y te orientamos sobre el
               mejor tratamiento para tu caso.
             </p>
@@ -96,14 +96,14 @@ export default async function BlogPostPage({ params }: PageProps) {
               href={site.bookingUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-4 inline-flex items-center justify-center rounded-full bg-mint-500 px-6 py-3 text-sm font-semibold text-white hover:bg-mint-600"
+              className="mt-4 inline-flex items-center justify-center rounded-lg bg-navy-900 px-6 py-3 text-sm font-semibold text-white hover:bg-emerald-600"
             >
               Reservar cita
             </a>
           </div>
 
           {otherPosts.length > 0 && (
-            <div className="mt-14 border-t border-navy-100 pt-10">
+            <div className="mt-14 border-t border-cream-300 pt-10">
               <h2 className="text-lg font-semibold text-navy-900">
                 Más artículos
               </h2>
@@ -112,7 +112,7 @@ export default async function BlogPostPage({ params }: PageProps) {
                   <Link
                     key={p.slug}
                     href={`/blog/${p.slug}`}
-                    className="group block overflow-hidden rounded-2xl border border-navy-100"
+                    className="group block overflow-hidden rounded-2xl border border-cream-300"
                   >
                     <div className="relative aspect-[16/10] w-full overflow-hidden">
                       <Image
@@ -124,7 +124,7 @@ export default async function BlogPostPage({ params }: PageProps) {
                       />
                     </div>
                     <div className="p-4">
-                      <p className="text-sm font-medium text-navy-900 group-hover:text-mint-600">
+                      <p className="text-sm font-medium text-navy-900 group-hover:text-emerald-600">
                         {p.title}
                       </p>
                     </div>

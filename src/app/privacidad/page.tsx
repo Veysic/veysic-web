@@ -18,7 +18,7 @@ export default function PrivacidadPage() {
             Política de privacidad
           </h1>
 
-          <div className="mt-8 space-y-6 text-sm leading-relaxed text-navy-700">
+          <div className="mt-8 space-y-6 text-sm leading-relaxed text-charcoal">
             <p>
               En {site.name} nos comprometemos a proteger la privacidad de los
               usuarios de nuestro sitio web y de nuestros pacientes y clientes,

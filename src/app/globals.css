@@ -1,37 +1,44 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #0b2340;
+  --background: #f5f0e8;
+  --foreground: #1b2b4b;
 
-  /* Navy — brand primary */
-  --color-navy-50: #eef3f9;
-  --color-navy-100: #d7e3f1;
-  --color-navy-200: #b0c7e3;
-  --color-navy-300: #82a4cf;
-  --color-navy-400: #547fb8;
-  --color-navy-500: #35619c;
-  --color-navy-600: #274a7c;
-  --color-navy-700: #1e3a63;
-  --color-navy-800: #142a4a;
-  --color-navy-900: #0b1d36;
-  --color-navy-950: #071328;
+  /* Navy — brand primary (headings, nav, footer) */
+  --color-navy-50: #f1f3f7;
+  --color-navy-100: #dee3ec;
+  --color-navy-200: #b9c4d6;
+  --color-navy-300: #8fa0bd;
+  --color-navy-400: #6379a0;
+  --color-navy-500: #465c85;
+  --color-navy-600: #34486c;
+  --color-navy-700: #263a58;
+  --color-navy-800: #1f304f;
+  --color-navy-900: #1b2b4b;
+  --color-navy-950: #101c33;
 
-  /* Health green — brand accent */
-  --color-mint-50: #eafbf3;
-  --color-mint-100: #cdf5e1;
-  --color-mint-200: #9be9c6;
-  --color-mint-300: #64d8a8;
-  --color-mint-400: #37c48d;
-  --color-mint-500: #1aa974;
-  --color-mint-600: #12895d;
-  --color-mint-700: #106e4c;
-  --color-mint-800: #10573e;
-  --color-mint-900: #0f4834;
-  --color-mint-950: #06281c;
+  /* Emerald — brand accent (buttons, highlights, icons) */
+  --color-emerald-50: #eaf4ee;
+  --color-emerald-100: #d1e8dc;
+  --color-emerald-200: #a4d1ba;
+  --color-emerald-300: #74b896;
+  --color-emerald-400: #4b9e76;
+  --color-emerald-500: #37905f;
+  --color-emerald-600: #2d7d5a;
+  --color-emerald-700: #256549;
+  --color-emerald-800: #1d4f3a;
+  --color-emerald-900: #163c2c;
+  --color-emerald-950: #0d2419;
 
-  --color-sand-50: #faf8f4;
-  --color-sand-100: #f3efe4;
+  /* Cream — warm background and borders */
+  --color-cream-100: #f5f0e8;
+  --color-cream-200: #efe7d8;
+  --color-cream-300: #e0d9cc;
+  --color-cream-400: #cabfa8;
+  --color-cream-500: #ab9d7d;
+
+  /* Charcoal — body copy */
+  --color-charcoal: #4a4a4a;
 }
 
 @theme inline {
@@ -50,23 +57,28 @@
   --color-navy-900: var(--color-navy-900);
   --color-navy-950: var(--color-navy-950);
 
-  --color-mint-50: var(--color-mint-50);
-  --color-mint-100: var(--color-mint-100);
-  --color-mint-200: var(--color-mint-200);
-  --color-mint-300: var(--color-mint-300);
-  --color-mint-400: var(--color-mint-400);
-  --color-mint-500: var(--color-mint-500);
-  --color-mint-600: var(--color-mint-600);
-  --color-mint-700: var(--color-mint-700);
-  --color-mint-800: var(--color-mint-800);
-  --color-mint-900: var(--color-mint-900);
-  --color-mint-950: var(--color-mint-950);
+  --color-emerald-50: var(--color-emerald-50);
+  --color-emerald-100: var(--color-emerald-100);
+  --color-emerald-200: var(--color-emerald-200);
+  --color-emerald-300: var(--color-emerald-300);
+  --color-emerald-400: var(--color-emerald-400);
+  --color-emerald-500: var(--color-emerald-500);
+  --color-emerald-600: var(--color-emerald-600);
+  --color-emerald-700: var(--color-emerald-700);
+  --color-emerald-800: var(--color-emerald-800);
+  --color-emerald-900: var(--color-emerald-900);
+  --color-emerald-950: var(--color-emerald-950);
 
-  --color-sand-50: var(--color-sand-50);
-  --color-sand-100: var(--color-sand-100);
+  --color-cream-100: var(--color-cream-100);
+  --color-cream-200: var(--color-cream-200);
+  --color-cream-300: var(--color-cream-300);
+  --color-cream-400: var(--color-cream-400);
+  --color-cream-500: var(--color-cream-500);
+
+  --color-charcoal: var(--color-charcoal);
 
   --font-sans: var(--font-inter);
-  --font-display: var(--font-poppins);
+  --font-display: var(--font-playfair);
 }
 
 body {
@@ -79,7 +91,8 @@ h1,
 h2,
 h3,
 h4 {
-  font-family: var(--font-display), var(--font-sans), sans-serif;
+  font-family: var(--font-display), Georgia, serif;
+  letter-spacing: -0.01em;
 }
 
 html {

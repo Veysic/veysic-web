@@ -3,23 +3,19 @@
 import { useState } from "react";
 import { faqs } from "@/data/faq";
 import ScrollReveal from "./ScrollReveal";
+import SectionHeading from "./SectionHeading";
 
 export default function FAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section className="bg-white py-20 sm:py-28">
+    <section className="bg-cream-100 py-20 sm:py-28">
       <div className="mx-auto max-w-3xl px-5 lg:px-8">
-        <ScrollReveal className="text-center">
-          <p className="text-sm font-semibold uppercase tracking-wider text-mint-600">
-            Preguntas frecuentes
-          </p>
-          <h2 className="mt-3 text-3xl font-bold text-navy-900 sm:text-4xl">
-            Resolvemos tus dudas
-          </h2>
+        <ScrollReveal>
+          <SectionHeading eyebrow="Preguntas frecuentes" title="Resolvemos tus dudas" />
         </ScrollReveal>
 
-        <div className="mt-12 divide-y divide-navy-100 rounded-2xl border border-navy-100">
+        <div className="mt-12 divide-y divide-cream-300 rounded-2xl border border-cream-300 bg-white">
           {faqs.map((faq, i) => {
             const isOpen = openIndex === i;
             return (
@@ -36,7 +32,7 @@ export default function FAQ() {
                     height="18"
                     viewBox="0 0 20 20"
                     fill="none"
-                    className={`flex-none text-mint-600 transition-transform duration-300 ${
+                    className={`flex-none text-emerald-600 transition-transform duration-300 ${
                       isOpen ? "rotate-180" : ""
                     }`}
                     aria-hidden="true"
@@ -56,7 +52,7 @@ export default function FAQ() {
                   }`}
                 >
                   <div className="overflow-hidden">
-                    <p className="px-6 pb-5 text-sm leading-relaxed text-navy-600">
+                    <p className="px-6 pb-5 text-sm leading-relaxed text-charcoal">
                       {faq.answer}
                     </p>
                   </div>

@@ -16,7 +16,7 @@ export default function AvisoLegalPage() {
         <div className="mx-auto max-w-3xl px-5 py-14 lg:px-8">
           <h1 className="text-3xl font-bold text-navy-900">Aviso legal</h1>
 
-          <div className="mt-8 space-y-6 text-sm leading-relaxed text-navy-700">
+          <div className="mt-8 space-y-6 text-sm leading-relaxed text-charcoal">
             <p>
               En cumplimiento de la Ley 34/2002, de 11 de julio, de Servicios de
               la Sociedad de la Información y de Comercio Electrónico (LSSI-CE),

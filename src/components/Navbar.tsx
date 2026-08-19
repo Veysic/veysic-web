@@ -18,10 +18,8 @@ export default function Navbar() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
-        scrolled
-          ? "bg-white/95 shadow-sm backdrop-blur border-b border-navy-100"
-          : "bg-white/0 border-b border-transparent"
+      className={`fixed inset-x-0 top-0 z-50 border-b border-cream-300 bg-white/95 backdrop-blur transition-shadow duration-300 ${
+        scrolled ? "shadow-[0_4px_20px_-8px_rgba(27,43,75,0.15)]" : "shadow-none"
       }`}
     >
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-8">
@@ -34,7 +32,7 @@ export default function Navbar() {
             <Link
               key={link.href}
               href={link.href}
-              className="text-sm font-medium text-navy-700 transition-colors hover:text-mint-600"
+              className="text-sm font-medium text-navy-700 transition-colors hover:text-emerald-600"
             >
               {link.label}
             </Link>
@@ -46,7 +44,7 @@ export default function Navbar() {
             href={site.bookingUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center rounded-full bg-mint-500 px-5 py-2.5 text-sm font-semibold text-white shadow-sm shadow-mint-500/30 transition-colors hover:bg-mint-600"
+            className="inline-flex items-center rounded-lg bg-emerald-600 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-emerald-700"
           >
             Reservar cita
           </a>
@@ -57,7 +55,7 @@ export default function Navbar() {
           onClick={() => setOpen((v) => !v)}
           aria-label={open ? "Cerrar menú" : "Abrir menú"}
           aria-expanded={open}
-          className="flex h-10 w-10 items-center justify-center rounded-full border border-navy-200 text-navy-800 lg:hidden"
+          className="flex h-10 w-10 items-center justify-center rounded-lg border border-cream-300 text-navy-800 lg:hidden"
         >
           <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
             {open ? (
@@ -80,14 +78,14 @@ export default function Navbar() {
       </nav>
 
       {open && (
-        <div className="border-t border-navy-100 bg-white px-5 pb-6 pt-2 lg:hidden">
+        <div className="border-t border-cream-300 bg-white px-5 pb-6 pt-2 lg:hidden">
           <div className="flex flex-col gap-1">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
                 onClick={() => setOpen(false)}
-                className="rounded-lg px-3 py-3 text-base font-medium text-navy-800 hover:bg-navy-50"
+                className="rounded-lg px-3 py-3 text-base font-medium text-navy-800 hover:bg-cream-100"
               >
                 {link.label}
               </Link>
@@ -97,7 +95,7 @@ export default function Navbar() {
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setOpen(false)}
-              className="mt-2 inline-flex items-center justify-center rounded-full bg-mint-500 px-5 py-3 text-base font-semibold text-white"
+              className="mt-2 inline-flex items-center justify-center rounded-lg bg-emerald-600 px-5 py-3 text-base font-semibold text-white"
             >
               Reservar cita
             </a>

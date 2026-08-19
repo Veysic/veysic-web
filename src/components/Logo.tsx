@@ -7,26 +7,26 @@ export default function Logo({ className = "", variant = "dark" }: LogoProps) {
   const textColor = variant === "light" ? "text-white" : "text-navy-900";
 
   return (
-    <span className={`inline-flex items-center gap-2 ${className}`}>
+    <span className={`inline-flex items-center gap-2.5 ${className}`}>
       <svg
-        width="34"
-        height="34"
-        viewBox="0 0 34 34"
+        width="26"
+        height="26"
+        viewBox="0 0 28 28"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         aria-hidden="true"
       >
-        <rect width="34" height="34" rx="9" className="fill-navy-900" />
         <path
-          d="M8 10.5 15.5 24 17 20.5 11 10.5H8Z"
-          className="fill-mint-400"
-        />
-        <path
-          d="M26 10.5 18.5 24 17 20.5 23 10.5H26Z"
-          className="fill-white"
+          d="M5.5 5.5 14 21.5 22.5 5.5"
+          className="stroke-emerald-500"
+          strokeWidth="2.4"
+          strokeLinecap="round"
+          strokeLinejoin="round"
         />
       </svg>
-      <span className={`font-display text-xl font-bold tracking-tight ${textColor}`}>
+      <span
+        className={`font-display text-xl font-bold uppercase tracking-[0.08em] ${textColor}`}
+      >
         Veysic
       </span>
     </span>

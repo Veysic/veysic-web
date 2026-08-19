@@ -1,4 +1,5 @@
 import ScrollReveal from "./ScrollReveal";
+import SectionHeading from "./SectionHeading";
 
 const reasons = [
   {
@@ -50,22 +51,20 @@ const reasons = [
 
 export default function WhyVeysic() {
   return (
-    <section className="bg-sand-50 py-20 sm:py-28">
+    <section className="bg-white py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
-        <ScrollReveal className="mx-auto max-w-2xl text-center">
-          <p className="text-sm font-semibold uppercase tracking-wider text-mint-600">
-            Por qué elegir Veysic
-          </p>
-          <h2 className="mt-3 text-3xl font-bold text-navy-900 sm:text-4xl">
-            Salud y rendimiento, con un trato que marca la diferencia
-          </h2>
+        <ScrollReveal>
+          <SectionHeading
+            eyebrow="Por qué elegir Veysic"
+            title="Salud y rendimiento, con un trato que marca la diferencia"
+          />
         </ScrollReveal>
 
         <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {reasons.map((reason, i) => (
             <ScrollReveal key={reason.title} delay={i * 100}>
-              <div className="h-full rounded-2xl border border-navy-100 bg-white p-7 shadow-sm transition-shadow hover:shadow-md">
-                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-mint-50 text-mint-600">
+              <div className="h-full rounded-2xl border border-cream-300 border-b-2 border-b-transparent bg-white p-7 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-b-emerald-500 hover:shadow-md">
+                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-50 text-emerald-600">
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                     {reason.icon}
                   </svg>
@@ -73,7 +72,7 @@ export default function WhyVeysic() {
                 <h3 className="mt-5 text-lg font-semibold text-navy-900">
                   {reason.title}
                 </h3>
-                <p className="mt-2 text-sm leading-relaxed text-navy-600">
+                <p className="mt-2 text-sm leading-relaxed text-charcoal">
                   {reason.description}
                 </p>
               </div>
