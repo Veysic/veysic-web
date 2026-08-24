@@ -42,7 +42,7 @@ export default function Contact() {
   }
 
   return (
-    <section id="contacto" className="bg-white py-20 sm:py-28">
+    <section id="contacto" className="bg-surface py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         <ScrollReveal>
           <SectionHeading
@@ -56,11 +56,11 @@ export default function Contact() {
           <ScrollReveal className="lg:col-span-3">
             <form
               onSubmit={handleSubmit}
-              className="rounded-2xl border border-cream-300 bg-white p-7 shadow-md sm:p-9"
+              className="rounded-2xl border border-cream-300 bg-surface p-7 shadow-md sm:p-9"
             >
               <div className="grid gap-5 sm:grid-cols-2">
                 <div>
-                  <label htmlFor="name" className="text-sm font-medium text-navy-800">
+                  <label htmlFor="name" className="text-sm font-medium text-cream-100">
                     Nombre
                   </label>
                   <input
@@ -68,11 +68,11 @@ export default function Contact() {
                     name="name"
                     type="text"
                     required
-                    className="mt-1.5 w-full rounded-lg border border-cream-400 px-4 py-2.5 text-sm text-navy-900 outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-100"
+                    className="mt-1.5 w-full rounded-lg border border-cream-400 px-4 py-2.5 text-sm text-cream-100 outline-none focus:border-burgundy-500 focus:ring-2 focus:ring-burgundy-100"
                   />
                 </div>
                 <div>
-                  <label htmlFor="phone" className="text-sm font-medium text-navy-800">
+                  <label htmlFor="phone" className="text-sm font-medium text-cream-100">
                     Teléfono
                   </label>
                   <input
@@ -80,11 +80,11 @@ export default function Contact() {
                     name="phone"
                     type="tel"
                     required
-                    className="mt-1.5 w-full rounded-lg border border-cream-400 px-4 py-2.5 text-sm text-navy-900 outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-100"
+                    className="mt-1.5 w-full rounded-lg border border-cream-400 px-4 py-2.5 text-sm text-cream-100 outline-none focus:border-burgundy-500 focus:ring-2 focus:ring-burgundy-100"
                   />
                 </div>
                 <div className="sm:col-span-2">
-                  <label htmlFor="email" className="text-sm font-medium text-navy-800">
+                  <label htmlFor="email" className="text-sm font-medium text-cream-100">
                     Email
                   </label>
                   <input
@@ -92,11 +92,11 @@ export default function Contact() {
                     name="email"
                     type="email"
                     required
-                    className="mt-1.5 w-full rounded-lg border border-cream-400 px-4 py-2.5 text-sm text-navy-900 outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-100"
+                    className="mt-1.5 w-full rounded-lg border border-cream-400 px-4 py-2.5 text-sm text-cream-100 outline-none focus:border-burgundy-500 focus:ring-2 focus:ring-burgundy-100"
                   />
                 </div>
                 <div className="sm:col-span-2">
-                  <label htmlFor="service" className="text-sm font-medium text-navy-800">
+                  <label htmlFor="service" className="text-sm font-medium text-cream-100">
                     Servicio de interés
                   </label>
                   <select
@@ -104,7 +104,7 @@ export default function Contact() {
                     name="service"
                     defaultValue=""
                     required
-                    className="mt-1.5 w-full rounded-lg border border-cream-400 bg-white px-4 py-2.5 text-sm text-navy-900 outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-100"
+                    className="mt-1.5 w-full rounded-lg border border-cream-400 bg-surface px-4 py-2.5 text-sm text-cream-100 outline-none focus:border-burgundy-500 focus:ring-2 focus:ring-burgundy-100"
                   >
                     <option value="" disabled>
                       Selecciona un servicio
@@ -117,7 +117,7 @@ export default function Contact() {
                   </select>
                 </div>
                 <div className="sm:col-span-2">
-                  <label htmlFor="message" className="text-sm font-medium text-navy-800">
+                  <label htmlFor="message" className="text-sm font-medium text-cream-100">
                     Mensaje
                   </label>
                   <textarea
@@ -125,7 +125,7 @@ export default function Contact() {
                     name="message"
                     rows={4}
                     required
-                    className="mt-1.5 w-full rounded-lg border border-cream-400 px-4 py-2.5 text-sm text-navy-900 outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-100"
+                    className="mt-1.5 w-full rounded-lg border border-cream-400 px-4 py-2.5 text-sm text-cream-100 outline-none focus:border-burgundy-500 focus:ring-2 focus:ring-burgundy-100"
                   />
                 </div>
               </div>
@@ -133,13 +133,13 @@ export default function Contact() {
               <button
                 type="submit"
                 disabled={status === "loading"}
-                className="mt-6 inline-flex w-full items-center justify-center rounded-lg bg-navy-900 px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-emerald-600 disabled:opacity-60 sm:w-auto"
+                className="mt-6 inline-flex w-full items-center justify-center rounded-lg bg-burgundy-600 px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-burgundy-500 disabled:opacity-60 sm:w-auto"
               >
                 {status === "loading" ? "Enviando..." : "Enviar mensaje"}
               </button>
 
               {status === "success" && (
-                <p className="mt-4 text-sm font-medium text-emerald-700">
+                <p className="mt-4 text-sm font-medium text-burgundy-700">
                   ¡Gracias! Hemos recibido tu mensaje y te contactaremos pronto.
                 </p>
               )}
@@ -163,17 +163,17 @@ export default function Contact() {
                   </li>
                   <li className="flex items-start gap-3">
                     <IconPhone />
-                    <a href={site.phoneHref} className="hover:text-emerald-400">
+                    <a href={site.phoneHref} className="hover:text-burgundy-400">
                       {site.phone}
                     </a>
                   </li>
                   <li className="flex items-start gap-3">
                     <IconMail />
                     <div className="flex flex-col">
-                      <a href={`mailto:${site.emails.luis}`} className="hover:text-emerald-400">
+                      <a href={`mailto:${site.emails.luis}`} className="hover:text-burgundy-400">
                         {site.emails.luis}
                       </a>
-                      <a href={`mailto:${site.emails.gonzalo}`} className="hover:text-emerald-400">
+                      <a href={`mailto:${site.emails.gonzalo}`} className="hover:text-burgundy-400">
                         {site.emails.gonzalo}
                       </a>
                     </div>
@@ -231,7 +231,7 @@ export default function Contact() {
 
 function IconPin() {
   return (
-    <svg width="18" height="18" viewBox="0 0 20 20" fill="none" className="mt-0.5 flex-none text-emerald-400" aria-hidden="true">
+    <svg width="18" height="18" viewBox="0 0 20 20" fill="none" className="mt-0.5 flex-none text-burgundy-400" aria-hidden="true">
       <path d="M10 18s6-5.1 6-9.8A6 6 0 0 0 4 8.2C4 12.9 10 18 10 18Z" stroke="currentColor" strokeWidth="1.5" />
       <circle cx="10" cy="8" r="2.2" stroke="currentColor" strokeWidth="1.5" />
     </svg>
@@ -239,14 +239,14 @@ function IconPin() {
 }
 function IconPhone() {
   return (
-    <svg width="18" height="18" viewBox="0 0 20 20" fill="none" className="mt-0.5 flex-none text-emerald-400" aria-hidden="true">
+    <svg width="18" height="18" viewBox="0 0 20 20" fill="none" className="mt-0.5 flex-none text-burgundy-400" aria-hidden="true">
       <path d="M4 4.5c0-.6.4-1 1-1h2.2c.4 0 .8.3.9.7l.8 2.8c.1.4 0 .8-.3 1.1L7.4 9.3a12 12 0 0 0 5.3 5.3l1.2-1.2c.3-.3.7-.4 1.1-.3l2.8.8c.4.1.7.5.7.9V17c0 .6-.4 1-1 1h-1C9.9 18 4 12.1 4 5.5v-1Z" stroke="currentColor" strokeWidth="1.5" />
     </svg>
   );
 }
 function IconMail() {
   return (
-    <svg width="18" height="18" viewBox="0 0 20 20" fill="none" className="mt-0.5 flex-none text-emerald-400" aria-hidden="true">
+    <svg width="18" height="18" viewBox="0 0 20 20" fill="none" className="mt-0.5 flex-none text-burgundy-400" aria-hidden="true">
       <rect x="3" y="5" width="14" height="10" rx="2" stroke="currentColor" strokeWidth="1.5" />
       <path d="M4 6.5 10 11l6-4.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
@@ -254,7 +254,7 @@ function IconMail() {
 }
 function IconClock() {
   return (
-    <svg width="18" height="18" viewBox="0 0 20 20" fill="none" className="mt-0.5 flex-none text-emerald-400" aria-hidden="true">
+    <svg width="18" height="18" viewBox="0 0 20 20" fill="none" className="mt-0.5 flex-none text-burgundy-400" aria-hidden="true">
       <circle cx="10" cy="10" r="7" stroke="currentColor" strokeWidth="1.5" />
       <path d="M10 6v4l2.5 1.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
     </svg>
@@ -276,7 +276,7 @@ function SocialIcon({
       target="_blank"
       rel="noopener noreferrer"
       aria-label={label}
-      className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:bg-emerald-500"
+      className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:bg-burgundy-500"
     >
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
         {children}

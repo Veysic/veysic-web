@@ -90,7 +90,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body className="min-h-full flex flex-col bg-cream-100 text-navy-900">
+      <body className="min-h-full flex flex-col bg-background text-cream-100">
         {children}
       </body>
     </html>

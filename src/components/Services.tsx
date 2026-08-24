@@ -6,7 +6,7 @@ import SectionHeading from "./SectionHeading";
 
 export default function Services() {
   return (
-    <section id="servicios" className="bg-cream-100 py-20 sm:py-28">
+    <section id="servicios" className="bg-background py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         <ScrollReveal>
           <SectionHeading
@@ -36,18 +36,18 @@ export default function Services() {
                 </div>
 
                 <div>
-                  <h3 className="text-2xl font-bold text-navy-900 sm:text-3xl">
+                  <h3 className="text-2xl font-bold text-cream-100 sm:text-3xl">
                     {service.name}
                   </h3>
-                  <p className="mt-4 text-charcoal leading-relaxed">
+                  <p className="mt-4 text-muted leading-relaxed">
                     {service.description}
                   </p>
 
                   <ul className="mt-6 space-y-2.5">
                     {service.includes.map((item) => (
-                      <li key={item} className="flex items-start gap-2.5 text-sm text-navy-800">
+                      <li key={item} className="flex items-start gap-2.5 text-sm text-cream-100">
                         <svg
-                          className="mt-0.5 h-5 w-5 flex-none text-emerald-600"
+                          className="mt-0.5 h-5 w-5 flex-none text-burgundy-600"
                           viewBox="0 0 20 20"
                           fill="none"
                           aria-hidden="true"
@@ -71,15 +71,15 @@ export default function Services() {
                         {service.prices.map((row, idx) => (
                           <tr
                             key={row.label}
-                            className={idx % 2 === 0 ? "bg-cream-100" : "bg-white"}
+                            className={idx % 2 === 0 ? "bg-surface" : "bg-background"}
                           >
                             <td className="px-4 py-3">
-                              <p className="font-medium text-navy-900">{row.label}</p>
+                              <p className="font-medium text-cream-100">{row.label}</p>
                               {row.detail && (
-                                <p className="mt-0.5 text-xs text-charcoal">{row.detail}</p>
+                                <p className="mt-0.5 text-xs text-muted">{row.detail}</p>
                               )}
                             </td>
-                            <td className="px-4 py-3 text-right align-top font-display text-base font-bold text-emerald-600 whitespace-nowrap">
+                            <td className="px-4 py-3 text-right align-top font-display text-base font-bold text-burgundy-600 whitespace-nowrap">
                               {row.price}
                             </td>
                           </tr>
@@ -92,7 +92,7 @@ export default function Services() {
                     href={site.bookingUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-7 inline-flex items-center justify-center rounded-lg bg-navy-900 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-emerald-600"
+                    className="mt-7 inline-flex items-center justify-center rounded-lg bg-burgundy-600 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-burgundy-500"
                   >
                     Reservar {service.name.toLowerCase()}
                   </a>

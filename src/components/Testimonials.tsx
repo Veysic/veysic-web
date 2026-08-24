@@ -26,7 +26,7 @@ function Stars({ rating }: { rating: number }) {
 
 export default function Testimonials() {
   return (
-    <section className="bg-cream-100 py-20 sm:py-28">
+    <section className="bg-background py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         <ScrollReveal>
           <SectionHeading
@@ -35,7 +35,7 @@ export default function Testimonials() {
           />
           <div className="mx-auto -mt-1 flex items-center justify-center gap-2">
             <Stars rating={5} />
-            <span className="text-sm font-medium text-charcoal">
+            <span className="text-sm font-medium text-muted">
               Basado en nuestras reseñas de Google
             </span>
           </div>
@@ -44,14 +44,14 @@ export default function Testimonials() {
         <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {testimonials.map((t, i) => (
             <ScrollReveal key={t.name} delay={i * 80}>
-              <figure className="flex h-full flex-col rounded-2xl border border-cream-300 bg-white p-6 shadow-sm">
+              <figure className="flex h-full flex-col rounded-2xl border border-cream-300 bg-surface p-6 shadow-sm">
                 <Stars rating={t.rating} />
-                <blockquote className="mt-4 flex-1 text-sm leading-relaxed text-charcoal">
+                <blockquote className="mt-4 flex-1 text-sm leading-relaxed text-muted">
                   “{t.text}”
                 </blockquote>
                 <figcaption className="mt-5 border-t border-cream-300 pt-4">
-                  <p className="text-sm font-semibold text-navy-900">{t.name}</p>
-                  <p className="text-xs font-medium text-emerald-600">{t.service}</p>
+                  <p className="text-sm font-semibold text-cream-100">{t.name}</p>
+                  <p className="text-xs font-medium text-burgundy-600">{t.service}</p>
                 </figcaption>
               </figure>
             </ScrollReveal>

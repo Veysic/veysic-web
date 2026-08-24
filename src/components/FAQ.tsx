@@ -9,13 +9,13 @@ export default function FAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section className="bg-cream-100 py-20 sm:py-28">
+    <section className="bg-background py-20 sm:py-28">
       <div className="mx-auto max-w-3xl px-5 lg:px-8">
         <ScrollReveal>
           <SectionHeading eyebrow="Preguntas frecuentes" title="Resolvemos tus dudas" />
         </ScrollReveal>
 
-        <div className="mt-12 divide-y divide-cream-300 rounded-2xl border border-cream-300 bg-white">
+        <div className="mt-12 divide-y divide-cream-300 rounded-2xl border border-cream-300 bg-surface">
           {faqs.map((faq, i) => {
             const isOpen = openIndex === i;
             return (
@@ -26,13 +26,13 @@ export default function FAQ() {
                   aria-expanded={isOpen}
                   className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left"
                 >
-                  <span className="font-semibold text-navy-900">{faq.question}</span>
+                  <span className="font-semibold text-cream-100">{faq.question}</span>
                   <svg
                     width="18"
                     height="18"
                     viewBox="0 0 20 20"
                     fill="none"
-                    className={`flex-none text-emerald-600 transition-transform duration-300 ${
+                    className={`flex-none text-burgundy-600 transition-transform duration-300 ${
                       isOpen ? "rotate-180" : ""
                     }`}
                     aria-hidden="true"
@@ -52,7 +52,7 @@ export default function FAQ() {
                   }`}
                 >
                   <div className="overflow-hidden">
-                    <p className="px-6 pb-5 text-sm leading-relaxed text-charcoal">
+                    <p className="px-6 pb-5 text-sm leading-relaxed text-muted">
                       {faq.answer}
                     </p>
                   </div>

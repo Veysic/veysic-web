@@ -22,7 +22,7 @@ export default function Footer() {
             <ul className="mt-4 space-y-2.5 text-sm">
               {navLinks.map((link) => (
                 <li key={link.href}>
-                  <Link href={link.href} className="hover:text-emerald-400">
+                  <Link href={link.href} className="hover:text-burgundy-400">
                     {link.label}
                   </Link>
                 </li>
@@ -37,12 +37,12 @@ export default function Footer() {
             <ul className="mt-4 space-y-2.5 text-sm">
               <li>{site.address.full}</li>
               <li>
-                <a href={site.phoneHref} className="hover:text-emerald-400">
+                <a href={site.phoneHref} className="hover:text-burgundy-400">
                   {site.phone}
                 </a>
               </li>
               <li>
-                <a href={`mailto:${site.emails.luis}`} className="hover:text-emerald-400">
+                <a href={`mailto:${site.emails.luis}`} className="hover:text-burgundy-400">
                   {site.emails.luis}
                 </a>
               </li>
@@ -61,7 +61,7 @@ export default function Footer() {
               href={site.bookingUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-4 inline-flex items-center justify-center rounded-lg bg-emerald-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-emerald-500"
+              className="mt-4 inline-flex items-center justify-center rounded-lg bg-burgundy-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-burgundy-500"
             >
               Reservar cita
             </a>
@@ -71,10 +71,10 @@ export default function Footer() {
         <div className="mt-12 flex flex-col gap-4 border-t border-white/15 pt-8 text-xs text-white/60 sm:flex-row sm:items-center sm:justify-between">
           <p>© 2025 {site.name}. Todos los derechos reservados.</p>
           <div className="flex gap-5">
-            <Link href="/aviso-legal" className="hover:text-emerald-400">
+            <Link href="/aviso-legal" className="hover:text-burgundy-400">
               Aviso legal
             </Link>
-            <Link href="/privacidad" className="hover:text-emerald-400">
+            <Link href="/privacidad" className="hover:text-burgundy-400">
               Política de privacidad
             </Link>
           </div>

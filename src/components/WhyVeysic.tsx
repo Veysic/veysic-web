@@ -51,7 +51,7 @@ const reasons = [
 
 export default function WhyVeysic() {
   return (
-    <section className="bg-white py-20 sm:py-28">
+    <section className="bg-surface py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         <ScrollReveal>
           <SectionHeading
@@ -63,16 +63,16 @@ export default function WhyVeysic() {
         <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {reasons.map((reason, i) => (
             <ScrollReveal key={reason.title} delay={i * 100}>
-              <div className="h-full rounded-2xl border border-cream-300 border-b-2 border-b-transparent bg-white p-7 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-b-emerald-500 hover:shadow-md">
-                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-50 text-emerald-600">
+              <div className="h-full rounded-2xl border border-cream-300 border-b-2 border-b-transparent bg-surface p-7 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-b-burgundy-500 hover:shadow-md">
+                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-burgundy-50 text-burgundy-600">
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                     {reason.icon}
                   </svg>
                 </div>
-                <h3 className="mt-5 text-lg font-semibold text-navy-900">
+                <h3 className="mt-5 text-lg font-semibold text-cream-100">
                   {reason.title}
                 </h3>
-                <p className="mt-2 text-sm leading-relaxed text-charcoal">
+                <p className="mt-2 text-sm leading-relaxed text-muted">
                   {reason.description}
                 </p>
               </div>

@@ -14,11 +14,11 @@ export default function PrivacidadPage() {
       <Navbar />
       <main className="pt-24">
         <div className="mx-auto max-w-3xl px-5 py-14 lg:px-8">
-          <h1 className="text-3xl font-bold text-navy-900">
+          <h1 className="text-3xl font-bold text-cream-100">
             Política de privacidad
           </h1>
 
-          <div className="mt-8 space-y-6 text-sm leading-relaxed text-charcoal">
+          <div className="mt-8 space-y-6 text-sm leading-relaxed text-muted">
             <p>
               En {site.name} nos comprometemos a proteger la privacidad de los
               usuarios de nuestro sitio web y de nuestros pacientes y clientes,
@@ -28,7 +28,7 @@ export default function PrivacidadPage() {
             </p>
 
             <section>
-              <h2 className="text-base font-semibold text-navy-900">
+              <h2 className="text-base font-semibold text-cream-100">
                 Responsable del tratamiento
               </h2>
               <p className="mt-2">
@@ -39,7 +39,7 @@ export default function PrivacidadPage() {
             </section>
 
             <section>
-              <h2 className="text-base font-semibold text-navy-900">
+              <h2 className="text-base font-semibold text-cream-100">
                 Finalidad del tratamiento
               </h2>
               <p className="mt-2">
@@ -51,7 +51,7 @@ export default function PrivacidadPage() {
             </section>
 
             <section>
-              <h2 className="text-base font-semibold text-navy-900">
+              <h2 className="text-base font-semibold text-cream-100">
                 Legitimación
               </h2>
               <p className="mt-2">
@@ -63,7 +63,7 @@ export default function PrivacidadPage() {
             </section>
 
             <section>
-              <h2 className="text-base font-semibold text-navy-900">
+              <h2 className="text-base font-semibold text-cream-100">
                 Conservación de los datos
               </h2>
               <p className="mt-2">
@@ -74,7 +74,7 @@ export default function PrivacidadPage() {
             </section>
 
             <section>
-              <h2 className="text-base font-semibold text-navy-900">
+              <h2 className="text-base font-semibold text-cream-100">
                 Derechos de las personas usuarias
               </h2>
               <p className="mt-2">
@@ -86,7 +86,7 @@ export default function PrivacidadPage() {
             </section>
 
             <section>
-              <h2 className="text-base font-semibold text-navy-900">
+              <h2 className="text-base font-semibold text-cream-100">
                 Seguridad
               </h2>
               <p className="mt-2">

@@ -6,7 +6,7 @@ import SectionHeading from "./SectionHeading";
 
 export default function Blog() {
   return (
-    <section id="blog" className="bg-white py-20 sm:py-28">
+    <section id="blog" className="bg-surface py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         <ScrollReveal>
           <SectionHeading
@@ -18,7 +18,7 @@ export default function Blog() {
         <div className="mt-14 grid gap-8 lg:grid-cols-3">
           {blogPosts.map((post, i) => (
             <ScrollReveal key={post.slug} delay={i * 100}>
-              <article className="flex h-full flex-col overflow-hidden rounded-2xl border border-cream-300 border-b-2 border-b-transparent bg-white shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-b-emerald-500 hover:shadow-md">
+              <article className="flex h-full flex-col overflow-hidden rounded-2xl border border-cream-300 border-b-2 border-b-transparent bg-surface shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-b-burgundy-500 hover:shadow-md">
                 <Link href={`/blog/${post.slug}`} className="relative block aspect-[16/10] w-full overflow-hidden">
                   <Image
                     src={post.image}
@@ -29,20 +29,20 @@ export default function Blog() {
                   />
                 </Link>
                 <div className="flex flex-1 flex-col p-6">
-                  <p className="text-xs font-medium text-charcoal/70">
+                  <p className="text-xs font-medium text-muted/70">
                     {post.dateLabel} · {post.readTime}
                   </p>
-                  <h3 className="mt-2 text-lg font-semibold leading-snug text-navy-900">
-                    <Link href={`/blog/${post.slug}`} className="hover:text-emerald-600">
+                  <h3 className="mt-2 text-lg font-semibold leading-snug text-cream-100">
+                    <Link href={`/blog/${post.slug}`} className="hover:text-burgundy-600">
                       {post.title}
                     </Link>
                   </h3>
-                  <p className="mt-3 flex-1 text-sm leading-relaxed text-charcoal">
+                  <p className="mt-3 flex-1 text-sm leading-relaxed text-muted">
                     {post.excerpt}
                   </p>
                   <Link
                     href={`/blog/${post.slug}`}
-                    className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-600 hover:text-emerald-700"
+                    className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-burgundy-600 hover:text-burgundy-700"
                   >
                     Leer más
                     <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
