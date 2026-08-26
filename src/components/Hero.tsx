@@ -6,11 +6,11 @@ export default function Hero() {
     <section id="inicio" className="relative overflow-hidden bg-background pt-32 pb-20 sm:pt-40 sm:pb-28">
       <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 lg:grid-cols-2 lg:gap-16 lg:px-8">
         <div>
-          <p className="text-sm font-semibold uppercase tracking-wider text-burgundy-600">
+          <p className="text-sm font-semibold uppercase tracking-wider text-gold-500">
             Fisioterapia · Entrenamiento Personal · Podología
           </p>
 
-          <h1 className="mt-5 text-4xl font-bold leading-[1.12] text-cream-100 sm:text-5xl lg:text-[3.4rem]">
+          <h1 className="mt-5 text-4xl font-normal leading-[1.12] text-cream-100 sm:text-5xl lg:text-[3.4rem]">
             Tu movimiento, tu salud,{" "}
             <em className="font-display italic text-burgundy-600">
               nuestra especialidad

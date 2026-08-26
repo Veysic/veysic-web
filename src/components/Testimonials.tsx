@@ -14,7 +14,7 @@ function Stars({ rating }: { rating: number }) {
           fill={i < rating ? "currentColor" : "none"}
           stroke="currentColor"
           strokeWidth="1.2"
-          className="text-amber-400"
+          className="text-gold-500"
           aria-hidden="true"
         >
           <path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.7l-5.2 2.9 1-5.8-4.2-4.1 5.8-.8L10 1.6Z" />

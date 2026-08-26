@@ -4,7 +4,7 @@ import { navLinks, site } from "@/lib/site";
 
 export default function Footer() {
   return (
-    <footer className="bg-navy-900 text-white/70">
+    <footer className="border-t border-gold-500/15 bg-background text-white/70">
       <div className="mx-auto max-w-7xl px-5 py-14 lg:px-8">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           <div>

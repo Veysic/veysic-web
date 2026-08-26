@@ -18,11 +18,11 @@ export default function SectionHeading({
 
   return (
     <div className={`flex max-w-2xl flex-col ${alignClasses} ${className}`}>
-      <p className="text-sm font-semibold uppercase tracking-wider text-burgundy-600">
+      <p className="text-sm font-semibold uppercase tracking-wider text-gold-500">
         {eyebrow}
       </p>
-      <h2 className="mt-3 text-3xl font-bold text-cream-100 sm:text-4xl">{title}</h2>
-      <span className="mt-4 h-[3px] w-14 rounded-full bg-burgundy-500" />
+      <h2 className="mt-3 text-3xl font-semibold text-cream-100 sm:text-4xl">{title}</h2>
+      <span className="mt-4 h-px w-14 bg-gold-500" />
       {description && (
         <p className="mt-4 text-muted leading-relaxed">{description}</p>
       )}

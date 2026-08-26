@@ -17,7 +17,7 @@ export default function Team() {
           {team.map((member, i) => (
             <ScrollReveal key={member.slug} delay={i * 100}>
               <div className="flex h-full flex-col items-center rounded-2xl border border-cream-300 border-b-2 border-b-transparent bg-surface p-8 text-center shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-b-burgundy-500 hover:shadow-md">
-                <div className="flex h-24 w-24 items-center justify-center rounded-full bg-gradient-to-br from-navy-700 to-navy-900 font-display text-2xl font-bold text-white ring-4 ring-burgundy-100">
+                <div className="flex h-24 w-24 items-center justify-center rounded-full bg-gradient-to-br from-burgundy-700 to-burgundy-950 font-display text-2xl font-bold text-white ring-4 ring-gold-500/30">
                   {member.initials}
                 </div>
                 <h3 className="mt-5 text-xl font-semibold text-cream-100">

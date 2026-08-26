@@ -1,64 +1,47 @@
 @import "tailwindcss";
 
 :root {
-  --background: #2c2c2c;
-  --foreground: #f5f0e8;
+  /* Fondo principal — negro/antracita muy oscuro */
+  --background: #111111;
+  --foreground: #ffffff;
 
-  /* Navy — secondary structural dark accent (footer, dark panels) */
-  --color-navy-50: #f1f3f7;
-  --color-navy-100: #dee3ec;
-  --color-navy-200: #b9c4d6;
-  --color-navy-300: #8fa0bd;
-  --color-navy-400: #6379a0;
-  --color-navy-500: #465c85;
-  --color-navy-600: #34486c;
-  --color-navy-700: #263a58;
-  --color-navy-800: #1f304f;
-  --color-navy-900: #1b2b4b;
-  --color-navy-950: #101c33;
+  /* Burdeos — acento principal (botones, highlights, iconos) */
+  --color-burgundy-50: #241318;
+  --color-burgundy-100: #33181f;
+  --color-burgundy-200: #4a2129;
+  --color-burgundy-300: #642a35;
+  --color-burgundy-400: #8a3444;
+  --color-burgundy-500: #93283a;
+  --color-burgundy-600: #7d1f2e;
+  --color-burgundy-700: #611723;
+  --color-burgundy-800: #4a1119;
+  --color-burgundy-900: #2b1015;
+  --color-burgundy-950: #1c0a0d;
 
-  /* Burgundy — brand accent (buttons, highlights, icons) */
-  --color-burgundy-50: #f7e8ea;
-  --color-burgundy-100: #efd0d5;
-  --color-burgundy-200: #dda3ac;
-  --color-burgundy-300: #c8737f;
-  --color-burgundy-400: #ac4a58;
-  --color-burgundy-500: #9b3140;
-  --color-burgundy-600: #8b1a2f;
-  --color-burgundy-700: #711526;
-  --color-burgundy-800: #59101e;
-  --color-burgundy-900: #3f0c16;
-  --color-burgundy-950: #26070d;
+  /* Dorado / arena — acento secundario para detalles premium */
+  --color-gold-300: #ded0b8;
+  --color-gold-400: #d2bb98;
+  --color-gold-500: #c4a882;
+  --color-gold-600: #ad9068;
+  --color-gold-700: #8f7654;
 
-  /* Cream — warm light tone (text on dark surfaces, borders) */
-  --color-cream-100: #f5f0e8;
-  --color-cream-200: #efe7d8;
-  --color-cream-300: #e0d9cc;
-  --color-cream-400: #cabfa8;
-  --color-cream-500: #ab9d7d;
+  /* Cream — reutilizado como escala de texto/bordes sobre fondo oscuro */
+  --color-cream-100: #ffffff;
+  --color-cream-200: #f2f2f2;
+  --color-cream-300: #2e2e2e;
+  --color-cream-400: #3a3a3a;
+  --color-cream-500: #b0b0b0;
 
-  /* Surface — raised dark panel (cards, alternating sections) */
-  --color-surface: #3d3d3d;
+  /* Surface — panel oscuro elevado (secciones alternas, tarjetas) */
+  --color-surface: #1e1e1e;
 
-  /* Muted — secondary body copy on dark backgrounds */
-  --color-muted: #b8b2a3;
+  /* Muted — texto secundario */
+  --color-muted: #b0b0b0;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-
-  --color-navy-50: var(--color-navy-50);
-  --color-navy-100: var(--color-navy-100);
-  --color-navy-200: var(--color-navy-200);
-  --color-navy-300: var(--color-navy-300);
-  --color-navy-400: var(--color-navy-400);
-  --color-navy-500: var(--color-navy-500);
-  --color-navy-600: var(--color-navy-600);
-  --color-navy-700: var(--color-navy-700);
-  --color-navy-800: var(--color-navy-800);
-  --color-navy-900: var(--color-navy-900);
-  --color-navy-950: var(--color-navy-950);
 
   --color-burgundy-50: var(--color-burgundy-50);
   --color-burgundy-100: var(--color-burgundy-100);
@@ -72,6 +55,12 @@
   --color-burgundy-900: var(--color-burgundy-900);
   --color-burgundy-950: var(--color-burgundy-950);
 
+  --color-gold-300: var(--color-gold-300);
+  --color-gold-400: var(--color-gold-400);
+  --color-gold-500: var(--color-gold-500);
+  --color-gold-600: var(--color-gold-600);
+  --color-gold-700: var(--color-gold-700);
+
   --color-cream-100: var(--color-cream-100);
   --color-cream-200: var(--color-cream-200);
   --color-cream-300: var(--color-cream-300);
@@ -81,7 +70,7 @@
   --color-surface: var(--color-surface);
   --color-muted: var(--color-muted);
 
-  --font-sans: var(--font-inter);
+  --font-sans: var(--font-jakarta);
   --font-display: var(--font-playfair);
 }
 
@@ -103,6 +92,18 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Línea decorativa fina en dorado, usada como separador entre secciones */
+.divider-gold {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--color-gold-500) 50%,
+    transparent
+  );
+  opacity: 0.35;
+}
+
 /* Scroll reveal */
 .reveal {
   opacity: 0;
@@ -120,5 +121,28 @@ html {
     opacity: 1;
     transform: none;
     transition: none;
+  }
+}
+
+/* Botón flotante de WhatsApp */
+@keyframes whatsapp-pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.55;
+  }
+  100% {
+    transform: scale(1.9);
+    opacity: 0;
+  }
+}
+
+.whatsapp-pulse-ring {
+  animation: whatsapp-pulse 2.2s ease-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp-pulse-ring {
+    animation: none;
+    display: none;
   }
 }

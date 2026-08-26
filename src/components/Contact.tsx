@@ -144,7 +144,7 @@ export default function Contact() {
                 </p>
               )}
               {status === "error" && (
-                <p className="mt-4 text-sm font-medium text-red-600">
+                <p className="mt-4 text-sm font-medium text-red-400">
                   Ha ocurrido un error al enviar el mensaje. Inténtalo de nuevo o
                   escríbenos por WhatsApp.
                 </p>
@@ -154,7 +154,7 @@ export default function Contact() {
 
           <ScrollReveal delay={120} className="lg:col-span-2">
             <div className="flex h-full flex-col gap-6">
-              <div className="rounded-2xl bg-navy-900 p-7 text-white">
+              <div className="rounded-2xl border border-gold-500/15 bg-burgundy-950 p-7 text-white">
                 <h3 className="text-lg font-semibold text-white">Datos de contacto</h3>
                 <ul className="mt-5 space-y-4 text-sm text-white/85">
                   <li className="flex items-start gap-3">
