@@ -61,7 +61,7 @@ export default function Footer() {
               href={site.bookingUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-4 inline-flex items-center justify-center rounded-lg bg-burgundy-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-burgundy-500"
+              className="mt-4 inline-flex items-center justify-center rounded-full bg-burgundy-600 px-5 py-2.5 text-sm font-semibold text-[#1C1C1E] hover:bg-burgundy-500"
             >
               Reservar cita
             </a>
@@ -69,7 +69,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-12 flex flex-col gap-4 border-t border-white/15 pt-8 text-xs text-white/60 sm:flex-row sm:items-center sm:justify-between">
-          <p>© 2025 {site.name}. Todos los derechos reservados.</p>
+          <p>© {new Date().getFullYear()} {site.name}. Todos los derechos reservados.</p>
           <div className="flex gap-5">
             <Link href="/aviso-legal" className="hover:text-burgundy-400">
               Aviso legal

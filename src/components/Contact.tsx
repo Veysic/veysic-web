@@ -133,7 +133,7 @@ export default function Contact() {
               <button
                 type="submit"
                 disabled={status === "loading"}
-                className="mt-6 inline-flex w-full items-center justify-center rounded-lg bg-burgundy-600 px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-burgundy-500 disabled:opacity-60 sm:w-auto"
+                className="mt-6 inline-flex w-full items-center justify-center rounded-full bg-burgundy-600 px-6 py-3.5 text-sm font-semibold text-[#1C1C1E] transition-colors hover:bg-burgundy-500 disabled:opacity-60 sm:w-auto"
               >
                 {status === "loading" ? "Enviando..." : "Enviar mensaje"}
               </button>
@@ -276,7 +276,7 @@ function SocialIcon({
       target="_blank"
       rel="noopener noreferrer"
       aria-label={label}
-      className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:bg-burgundy-500"
+      className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:text-[#1C1C1E] hover:bg-burgundy-500"
     >
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
         {children}

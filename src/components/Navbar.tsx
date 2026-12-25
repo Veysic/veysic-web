@@ -44,7 +44,7 @@ export default function Navbar() {
             href={site.bookingUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center rounded-lg bg-burgundy-600 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-burgundy-700"
+            className="inline-flex items-center rounded-full bg-burgundy-600 px-5 py-2.5 text-sm font-semibold text-[#1C1C1E] transition-colors hover:bg-burgundy-700"
           >
             Reservar cita
           </a>
@@ -95,7 +95,7 @@ export default function Navbar() {
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setOpen(false)}
-              className="mt-2 inline-flex items-center justify-center rounded-lg bg-burgundy-600 px-5 py-3 text-base font-semibold text-white"
+              className="mt-2 inline-flex items-center justify-center rounded-full bg-burgundy-600 px-5 py-3 text-base font-semibold text-[#1C1C1E]"
             >
               Reservar cita
             </a>

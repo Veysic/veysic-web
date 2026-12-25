@@ -36,7 +36,7 @@ export default function Services() {
                 </div>
 
                 <div>
-                  <h3 className="text-2xl font-bold text-cream-100 sm:text-3xl">
+                  <h3 className="text-2xl font-light text-cream-100 sm:text-3xl">
                     {service.name}
                   </h3>
                   <p className="mt-4 text-muted leading-relaxed">
@@ -79,7 +79,7 @@ export default function Services() {
                                 <p className="mt-0.5 text-xs text-muted">{row.detail}</p>
                               )}
                             </td>
-                            <td className="px-4 py-3 text-right align-top font-display text-base font-bold text-burgundy-600 whitespace-nowrap">
+                            <td className="px-4 py-3 text-right align-top text-base font-bold text-burgundy-600 whitespace-nowrap">
                               {row.price}
                             </td>
                           </tr>
@@ -92,7 +92,7 @@ export default function Services() {
                     href={site.bookingUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-7 inline-flex items-center justify-center rounded-lg bg-burgundy-600 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-burgundy-500"
+                    className="mt-7 inline-flex items-center justify-center rounded-full bg-burgundy-600 px-6 py-3 text-sm font-semibold text-[#1C1C1E] transition-colors hover:bg-burgundy-500"
                   >
                     Reservar {service.name.toLowerCase()}
                   </a>
