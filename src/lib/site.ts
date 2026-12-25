@@ -3,7 +3,7 @@ export const site = {
   tagline: "Fisioterapia, entrenamiento personal y podología en Sevilla",
   description:
     "Centro de fisioterapia, entrenamiento personal y podología en Sevilla. Atención personalizada en grupos reducidos de máximo 5 personas. Reserva tu cita online.",
-  url: "https://www.veysic.es",
+  url: "https://www.veysic.com",
   bookingUrl: "https://veysic-app-omega.vercel.app/reservar",
   address: {
     street: "Avda. Paseo de Europa 7-9",
