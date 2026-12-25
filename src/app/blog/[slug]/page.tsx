@@ -63,7 +63,7 @@ export default async function BlogPostPage({ params }: PageProps) {
           <p className="mt-6 text-sm font-medium text-muted/70">
             {post.dateLabel} · {post.readTime} · Por {post.author}
           </p>
-          <h1 className="mt-3 text-3xl font-bold leading-tight text-cream-100 sm:text-4xl">
+          <h1 className="mt-3 text-3xl font-light leading-tight text-cream-100 sm:text-4xl">
             {post.title}
           </h1>
 
@@ -96,7 +96,7 @@ export default async function BlogPostPage({ params }: PageProps) {
               href={site.bookingUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-4 inline-flex items-center justify-center rounded-lg bg-burgundy-600 px-6 py-3 text-sm font-semibold text-white hover:bg-burgundy-500"
+              className="mt-4 inline-flex items-center justify-center rounded-full bg-burgundy-600 px-6 py-3 text-sm font-semibold text-[#1C1C1E] hover:bg-burgundy-500"
             >
               Reservar cita
             </a>
